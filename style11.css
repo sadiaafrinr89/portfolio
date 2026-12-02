@@ -1844,7 +1844,20 @@ body.cursor-active button {
 .journey-entry { padding: 0 clamp(36px, 5vw, 80px) 0 clamp(16px, 2vw, 40px); max-width: 540px; }
 .journey-step:nth-child(even) .journey-entry { grid-column: 2; padding: 0 clamp(16px, 2vw, 40px) 0 clamp(36px, 5vw, 80px); }
 .journey-label { font-size: 10px; line-height: 1.6; text-transform: uppercase; letter-spacing: .055em; color: #73776f; margin-bottom: 18px; }
-.journey-company { display: flex; align-items: center; min-height: 32px; margin: 0 0 14px; font-family: var(--font-body); font-size: 18px; font-weight: 500; line-height: 1.5; color: var(--brand-dark); }
+.journey-company {
+  display: table;
+  max-width: 100%;
+  margin: 0 0 32px;
+  padding-bottom: 8px;
+  border-bottom: 1px solid color-mix(in srgb, var(--brand-dark) 30%, transparent);
+  font-family: var(--font-display);
+  font-size: 22px;
+  font-style: italic;
+  font-weight: 500;
+  letter-spacing: -.015em;
+  line-height: 1.4;
+  color: var(--brand-dark);
+}
 .journey-role { font-family: var(--font-display); font-size: clamp(24px, 2.2vw, 34px); font-weight: 500; letter-spacing: -.02em; line-height: 1.2; margin-bottom: 14px; }
 .journey-description { font-family: var(--font-body); font-size: 14px; line-height: 1.75; color: #4e554e; max-width: 45ch; }
 .journey-closing { width: fit-content; margin: 16px 5% 0 auto; font-size: 22px; }
@@ -2101,3 +2114,9 @@ body.cursor-over-control .cursor-ring { visibility: hidden; }
 /* Original wordmark with the footer flower. */
 .logo--wordmark { display: inline-flex; align-items: center; gap: 0; flex: 0 0 auto; line-height: 1.232; }
 .logo--wordmark .logo-flower { display: block; width: 28px; height: 28px; flex: none; }
+
+/* Extra breathing room before the footer. */
+.experience.experience-timeline { padding-bottom: 240px; }
+@media (max-width: 600px) {
+  .experience.experience-timeline { padding-bottom: 128px; }
+}
